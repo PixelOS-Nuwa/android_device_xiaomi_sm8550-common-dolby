@@ -6,9 +6,6 @@
 
 DOLBY_PATH := device/xiaomi/sm8550-common-dolby
 
-PRODUCT_SOONG_NAMESPACES += \
-    vendor/xiaomi/sm8550-common-dolby
-
 # System Properties
 TARGET_ODM_PROP += $(DOLBY_PATH)/dolby.prop
 

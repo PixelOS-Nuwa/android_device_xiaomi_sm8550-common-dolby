@@ -5,11 +5,8 @@
 vendor/lib64/libspatializerparamstorage.so
 
 # Audio FX modules
-vendor/lib64/soundfx/libasphere.so
 vendor/lib64/soundfx/libdlbvol.so
 vendor/lib64/soundfx/libhwdap.so
-vendor/lib64/soundfx/libmisoundfx.so
-vendor/lib64/soundfx/libquasar.so
 vendor/lib64/soundfx/libshoebox.so
 vendor/lib64/soundfx/libspatializer.so
 vendor/lib64/soundfx/libswgamedap.so
@@ -17,7 +14,6 @@ vendor/lib64/soundfx/libswspatializer.so
 vendor/lib64/soundfx/libswvqe.so
 
 # Dolby
-odm/etc/dolby/dax-default.xml
 vendor/bin/hw/dolbycodec2
 vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service
 vendor/bin/hw/vendor.dolby.media.c2@1.0-service
@@ -47,5 +43,8 @@ vendor/lib64/vendor.dolby.hardware.dms@2.0-impl.so
 vendor/lib64/vendor.dolby.hardware.dms@2.0.so
 
 # Media configs
+vendor/etc/media_codecs.xml
 vendor/etc/media_codecs_dolby_audio.xml
+vendor/etc/media_codecs_kalama_vendor.xml
 vendor/etc/media_codecs_kalama_vendor_without_dvenc.xml
+vendor/etc/media_codecs_performance_kalama_vendor.xml
