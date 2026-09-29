@@ -27,7 +27,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libDecoderProcessor.so',
         'vendor/lib64/libdlbdsservice.so',
         'vendor/lib64/libdlbpreg.so',
-        'vendor/lib64/libqc2audio_hwaudiocodec.so',
         'vendor/lib64/libswspatializer_ext.so',
         'vendor/lib64/soundfx/libdlbvol.so',
         'vendor/lib64/soundfx/libhwdap.so',
